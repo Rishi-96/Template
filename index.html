@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Anuj Traders | Printing & Packaging Press</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    :root {
+      --ink-black: #111827;
+      --paper-white: #f9fafb;
+      --press-gray: #e5e7eb;
+      --ink-cyan: #06b6d4;
+      --ink-magenta: #db2777;
+      --ink-yellow: #facc15;
+      --ink-black-key: #111827;
+      --industrial-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, Inter, sans-serif;
+      background:
+        linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("https://images.unsplash.com/photo-1589820296156-2454bb8b93f6?q=80&w=1200&auto=format&fit=crop");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(16px, 4vw, 40px);
+      color: var(--ink-black);
+    }
+
+    .press-wrapper {
+      width: 100%;
+      max-width: 430px;
+    }
+
+    .press-card {
+      background: var(--paper-white);
+      border-radius: 22px;
+      padding: clamp(22px, 4vw, 32px);
+      box-shadow: var(--industrial-shadow);
+      border-top: 6px solid var(--ink-cyan);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .press-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, var(--ink-cyan) 0%,
+                          var(--ink-magenta) 33%,
+                          var(--ink-yellow) 66%,
+                          var(--ink-black-key) 100%);
+      height: 5px;
+      top: 0;
+      left: 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .press-logo {
+      width: 78px;
+      height: 78px;
+      border-radius: 14px;
+      background:
+        linear-gradient(135deg, var(--ink-cyan), var(--ink-magenta));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 30px;
+      color: white;
+      margin-bottom: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .brand h1 {
+      font-size: clamp(20px, 5vw, 24px);
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
+
+    .brand p {
+      margin-top: 4px;
+      font-size: 13px;
+      color: #374151;
+      font-weight: 600;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 14px 0 22px;
+      font-size: 11px;
+    }
+
+    .service {
+      background: var(--press-gray);
+      padding: 8px 10px;
+      border-radius: 999px;
+      text-align: center;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #111827;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-btn {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      color: #111827;
+      background: white;
+      transition: 0.18s ease;
+    }
+
+    .link-btn strong {
+      font-weight: 800;
+      font-size: 15px;
+      margin-bottom: 2px;
+    }
+
+    .link-btn span {
+      font-size: 12px;
+      color: #4b5563;
+    }
+
+    .link-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(0,0,0,0.2);
+      border-color: var(--ink-cyan);
+    }
+
+    .primary {
+      border-left: 6px solid var(--ink-magenta);
+    }
+
+    .location {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px dashed #d1d5db;
+      text-align: center;
+    }
+
+    .location small {
+      letter-spacing: 0.18em;
+      font-weight: 700;
+      font-size: 11px;
+      color: #6b7280;
+    }
+
+    .location p {
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 5px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 11px;
+      margin-top: 10px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="press-wrapper">
+
+    <section class="press-card">
+
+      <!-- BRAND HEADER -->
+      <div class="brand">
+        <div class="press-logo">AT</div>
+        <h1>Anuj Traders</h1>
+        <p>Printing • Packaging • Branding Solutions</p>
+      </div>
+
+      <!-- CORE SERVICES -->
+      <div class="services">
+        <div class="service">Offset Printing</div>
+        <div class="service">Box Packaging</div>
+        <div class="service">Digital Print</div>
+        <div class="service">Brand Labels</div>
+        <div class="service">Carry Bags</div>
+        <div class="service">Custom Die-Cut</div>
+      </div>
+
+      <!-- ACTION LINKS -->
+      <div class="links">
+
+        <a class="link-btn primary" href="#">
+          <strong>Instagram</strong>
+          <span>View our printed samples & work</span>
+        </a>
+
+        <a class="link-btn" href="#">
+          <strong>WhatsApp</strong>
+          <span>Instant quote & order discussion</span>
+        </a>
+
+        <a class="link-btn" href="#">
+          <strong>Product Catalogue</strong>
+          <span>Explore box styles, bags & labels</span>
+        </a>
+
+        <a class="link-btn" href="#">
+          <strong>Price List</strong>
+          <span>Get updated printing & packaging rates</span>
+        </a>
+
+        <a class="link-btn" href="#">
+          <strong>Ready Stock Boxes</strong>
+          <span>Available sizes with instant pricing</span>
+        </a>
+
+        <a class="link-btn" href="#">
+          <strong>Official Website</strong>
+          <span>Company profile, machines & bulk orders</span>
+        </a>
+
+      </div>
+
+      <!-- LOCATION -->
+      <div class="location">
+        <small>PRESS LOCATION</small>
+        <p>Add your workshop / factory location</p>
+      </div>
+
+      <div class="footer">
+        © Anuj Traders – Printing Press
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
